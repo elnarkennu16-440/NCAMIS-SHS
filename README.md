@@ -1,5 +1,7 @@
 # NCAMIS - Northills College of Asia Management Information System (SHS)
 
+![alt text](image.png)
+
 ## Project Description
 The **Northills College of Asia Management Information System (NCAMIS)** is a comprehensive web-based platform designed to streamline the academic and administrative processes for the Senior High School department. This system provides a centralized interface for managing student records, faculty data, and admissions, fostering efficient communication between the administration, faculty, students, and parents.
 
